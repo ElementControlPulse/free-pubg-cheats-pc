@@ -23,4 +23,4 @@ Before committing to any long-term arrangement, we want you to test the build us
 ## Moving to Paid Access for Ongoing Use
 
 When your initial 7-day trial period expires and you are ready for full ongoing use, you can easily transition to our paid access tiers. Upgrading unlocks continuous updates, priority support channels, and uninterrupted access to the latest improvements we push to the build. Simply apply your new activation key into your existing folder setup to maintain your configuration without reinstalling. We keep the transition process simple so you can get back into your matches immediately.
-                                   
+                                    
